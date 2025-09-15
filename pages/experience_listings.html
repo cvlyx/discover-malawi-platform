@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover Authentic Malawi Experiences - Cultural Tours & Adventures</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Explore authentic Malawian tourism experiences including safaris, cultural tours, and adventure activities. Book directly with local guides and support community-based tourism." />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fdiscoverm4563back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <nav class="nav-sticky bg-white/95 backdrop-blur-cultural border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="homepage.html" class="flex items-center space-x-2">
+                        <svg class="w-8 h-8 text-primary" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2L4 8v16l12 6 12-6V8L16 2zm0 2.5L25.5 9 16 13.5 6.5 9 16 4.5zM6 10.5l9 4.5v11l-9-4.5v-11zm11 15.5v-11l9-4.5v11l-9 4.5z"/>
+                        </svg>
+                        <span class="font-heading font-bold text-xl text-primary">Discover Malawi</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="experience_listings.html" class="text-primary font-medium">Experiences</a>
+                    <a href="artisan_marketplace.html" class="text-gray-700 hover:text-primary transition-colors">Marketplace</a>
+                    <a href="javascript:void(0)" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="javascript:void(0)" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                    <button class="btn-primary">Book Now</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="touch-target text-gray-700 hover:text-primary">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="md:hidden hidden border-t border-gray-100 py-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="homepage.html" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="experience_listings.html" class="text-primary font-medium">Experiences</a>
+                    <a href="artisan_marketplace.html" class="text-gray-700 hover:text-primary transition-colors">Marketplace</a>
+                    <a href="javascript:void(0)" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="javascript:void(0)" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                    <button class="btn-primary w-full mt-4">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-16 bg-gradient-to-r from-primary-600 to-primary-800 text-white">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Malawian landscape" class="w-full h-full object-cover" loading="eager" onerror="this.src='https://images.pexels.com/photos/1450360/pexels-photo-1450360.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-fluid-3xl md:text-5xl font-heading font-bold mb-4">
+                Authentic Malawi Experiences
+            </h1>
+            <p class="text-fluid-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-8">
+                Discover unforgettable adventures, cultural immersions, and wildlife encounters with local guides
+            </p>
+            <div class="flex items-center justify-center text-white/80">
+                <span id="total-experiences" class="font-semibold">24</span>
+                <span class="ml-2">experiences available</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="py-8 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Search Bar -->
+            <div class="mb-6">
+                <div class="relative max-w-2xl mx-auto">
+                    <input type="text" id="search-input" placeholder="Search experiences by name, location, or activity..." class="input-field pl-12 pr-4 w-full text-lg" autocomplete="off" />
+                    <div class="absolute left-4 top-1/2 transform -translate-y-1/2">
+                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+                <!-- Filter Button (Mobile) -->
+                <div class="lg:hidden">
+                    <button id="mobile-filter-button" class="btn-primary w-full flex items-center justify-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.207A1 1 0 013 6.5V4z"/>
+                        </svg>
+                        Filters & Sort
+                    </button>
+                </div>
+
+                <!-- Desktop Filters -->
+                <div class="hidden lg:flex flex-wrap items-center gap-4">
+                    <!-- Experience Type Filter -->
+                    <div class="flex items-center space-x-2">
+                        <span class="text-sm font-medium text-gray-700">Type:</span>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="filter-chip active" data-filter="all">All</button>
+                            <button class="filter-chip" data-filter="cultural">Cultural</button>
+                            <button class="filter-chip" data-filter="adventure">Adventure</button>
+                            <button class="filter-chip" data-filter="safari">Safari</button>
+                            <button class="filter-chip" data-filter="workshop">Workshop</button>
+                        </div>
+                    </div>
+
+                    <!-- Price Range -->
+                    <div class="flex items-center space-x-2">
+                        <span class="text-sm font-medium text-gray-700">Price:</span>
+                        <select id="price-filter" class="text-sm border border-gray-200 rounded px-3 py-1 focus:outline-none focus:ring-2 focus:ring-primary-500">
+                            <option value="all">All Prices</option>
+                            <option value="0-100">$0 - $100</option>
+                            <option value="100-300">$100 - $300</option>
+                            <option value="300-500">$300 - $500</option>
+                            <option value="500+">$500+</option>
+                        </select>
+                    </div>
+
+                    <!-- Duration Filter -->
+                    <div class="flex items-center space-x-2">
+                        <span class="text-sm font-medium text-gray-700">Duration:</span>
+                        <select id="duration-filter" class="text-sm border border-gray-200 rounded px-3 py-1 focus:outline-none focus:ring-2 focus:ring-primary-500">
+                            <option value="all">Any Duration</option>
+                            <option value="half-day">Half Day</option>
+                            <option value="full-day">Full Day</option>
+                            <option value="2-3-days">2-3 Days</option>
+                            <option value="week+">1 Week+</option>
+                        </select>
+                    </div>
+
+                    <!-- Location Filter -->
+                    <div class="flex items-center space-x-2">
+                        <span class="text-sm font-medium text-gray-700">Location:</span>
+                        <select id="location-filter" class="text-sm border border-gray-200 rounded px-3 py-1 focus:outline-none focus:ring-2 focus:ring-primary-500">
+                            <option value="all">All Locations</option>
+                            <option value="lilongwe">Lilongwe</option>
+                            <option value="blantyre">Blantyre</option>
+                            <option value="mangochi">Mangochi</option>
+                            <option value="liwonde">Liwonde</option>
+                            <option value="dedza">Dedza</option>
+                            <option value="nkhata-bay">Nkhata Bay</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Sort Controls -->
+                <div class="hidden lg:flex items-center space-x-2">
+                    <span class="text-sm font-medium text-gray-700">Sort by:</span>
+                    <select id="sort-select" class="text-sm border border-gray-200 rounded px-3 py-1 focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        <option value="relevance">Relevance</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                        <option value="duration">Duration</option>
+                        <option value="newest">Newest</option>
+                    </select>
+                </div>
+
+                <!-- Clear Filters -->
+                <button id="clear-filters" class="hidden lg:block text-sm text-primary hover:text-primary-700 font-medium">
+                    Clear All Filters
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Filter Panel -->
+    <div id="mobile-filter-panel" class="fixed inset-0 z-50 lg:hidden hidden">
+        <div class="absolute inset-0 bg-black/50" id="filter-overlay"></div>
+        <div class="absolute bottom-0 left-0 right-0 bg-white rounded-t-lg max-h-[80vh] overflow-y-auto">
+            <div class="p-6">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="text-lg font-heading font-semibold">Filters & Sort</h3>
+                    <button id="close-filter-panel" class="touch-target text-gray-500 hover:text-gray-700">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Mobile Filter Content -->
+                <div class="space-y-6">
+                    <!-- Experience Type -->
+                    <div>
+                        <h4 class="font-medium text-gray-900 mb-3">Experience Type</h4>
+                        <div class="grid grid-cols-2 gap-2">
+                            <button class="mobile-filter-chip active" data-filter="all">All</button>
+                            <button class="mobile-filter-chip" data-filter="cultural">Cultural</button>
+                            <button class="mobile-filter-chip" data-filter="adventure">Adventure</button>
+                            <button class="mobile-filter-chip" data-filter="safari">Safari</button>
+                            <button class="mobile-filter-chip" data-filter="workshop">Workshop</button>
+                        </div>
+                    </div>
+
+                    <!-- Price Range -->
+                    <div>
+                        <h4 class="font-medium text-gray-900 mb-3">Price Range</h4>
+                        <select id="mobile-price-filter" class="input-field">
+                            <option value="all">All Prices</option>
+                            <option value="0-100">$0 - $100</option>
+                            <option value="100-300">$100 - $300</option>
+                            <option value="300-500">$300 - $500</option>
+                            <option value="500+">$500+</option>
+                        </select>
+                    </div>
+
+                    <!-- Duration -->
+                    <div>
+                        <h4 class="font-medium text-gray-900 mb-3">Duration</h4>
+                        <select id="mobile-duration-filter" class="input-field">
+                            <option value="all">Any Duration</option>
+                            <option value="half-day">Half Day</option>
+                            <option value="full-day">Full Day</option>
+                            <option value="2-3-days">2-3 Days</option>
+                            <option value="week+">1 Week+</option>
+                        </select>
+                    </div>
+
+                    <!-- Location -->
+                    <div>
+                        <h4 class="font-medium text-gray-900 mb-3">Location</h4>
+                        <select id="mobile-location-filter" class="input-field">
+                            <option value="all">All Locations</option>
+                            <option value="lilongwe">Lilongwe</option>
+                            <option value="blantyre">Blantyre</option>
+                            <option value="mangochi">Mangochi</option>
+                            <option value="liwonde">Liwonde</option>
+                            <option value="dedza">Dedza</option>
+                            <option value="nkhata-bay">Nkhata Bay</option>
+                        </select>
+                    </div>
+
+                    <!-- Sort -->
+                    <div>
+                        <h4 class="font-medium text-gray-900 mb-3">Sort By</h4>
+                        <select id="mobile-sort-select" class="input-field">
+                            <option value="relevance">Relevance</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="rating">Highest Rated</option>
+                            <option value="duration">Duration</option>
+                            <option value="newest">Newest</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Mobile Filter Actions -->
+                <div class="flex gap-3 mt-8 pt-6 border-t border-gray-200">
+                    <button id="mobile-clear-filters" class="flex-1 btn-secondary">Clear All</button>
+                    <button id="apply-filters" class="flex-1 btn-primary">Apply Filters</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Section -->
+    <section class="py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Results Header -->
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center space-x-4">
+                    <h2 class="text-fluid-xl font-heading font-semibold text-gray-900">
+                        <span id="results-count">24</span> Experiences Found
+                    </h2>
+                    <div id="active-filters" class="flex flex-wrap gap-2"></div>
+                </div>
+                
+                <!-- View Toggle -->
+                <div class="hidden md:flex items-center space-x-2">
+                    <button id="grid-view" class="view-toggle active" data-view="grid">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM11 13a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                        </svg>
+                    </button>
+                    <button id="list-view" class="view-toggle" data-view="list">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Loading State -->
+            <div id="loading-skeleton" class="hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="skeleton-card">
+                        <div class="skeleton h-48 rounded-t-lg"></div>
+                        <div class="p-6 space-y-3">
+                            <div class="skeleton-text w-3/4"></div>
+                            <div class="skeleton-text w-1/2"></div>
+                            <div class="skeleton-text w-full"></div>
+                            <div class="flex justify-between">
+                                <div class="skeleton-text w-1/4"></div>
+                                <div class="skeleton-text w-1/3"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skeleton-card">
+                        <div class="skeleton h-48 rounded-t-lg"></div>
+                        <div class="p-6 space-y-3">
+                            <div class="skeleton-text w-3/4"></div>
+                            <div class="skeleton-text w-1/2"></div>
+                            <div class="skeleton-text w-full"></div>
+                            <div class="flex justify-between">
+                                <div class="skeleton-text w-1/4"></div>
+                                <div class="skeleton-text w-1/3"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skeleton-card">
+                        <div class="skeleton h-48 rounded-t-lg"></div>
+                        <div class="p-6 space-y-3">
+                            <div class="skeleton-text w-3/4"></div>
+                            <div class="skeleton-text w-1/2"></div>
+                            <div class="skeleton-text w-full"></div>
+                            <div class="flex justify-between">
+                                <div class="skeleton-text w-1/4"></div>
+                                <div class="skeleton-text w-1/3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience Grid -->
+            <div id="experiences-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Experience Card 1 -->
+                <div class="experience-card card group cursor-pointer" data-type="cultural" data-price="285" data-duration="3-days" data-location="mangochi" data-rating="4.9" onclick="window.location.href='experience_details.html'">
+                    <div class="relative overflow-hidden rounded-t-lg">
+                        <img src="https://images.pixabay.com/photo/2019/07/25/18/58/lake-malawi-4362341_1280.jpg" alt="Lake Malawi cultural tour" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1547036967-23d11aacaee0?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">Cultural</span>
+                        </div>
+                        <button class="wishlist-btn absolute top-4 right-4 w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <svg class="w-4 h-4 text-gray-600 hover:text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-semibold text-lg text-gray-900 mb-2">Lake Malawi Village Experience</h3>
+                        <p class="text-gray-600 text-sm mb-4">Experience traditional fishing methods and local customs with lakeside communities</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-900">4.9</span>
+                                <span class="text-sm text-gray-500 ml-1">(127 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-sm text-gray-500 mb-4">
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                </svg>
+                                3 days
+                            </span>
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                Mangochi
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">$285</span>
+                                <span class="text-sm text-gray-500">per person</span>
+                            </div>
+                            <button class="btn-primary text-sm px-4 py-2">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Card 2 -->
+                <div class="experience-card card group cursor-pointer" data-type="adventure" data-price="420" data-duration="2-3-days" data-location="liwonde" data-rating="4.8" onclick="window.location.href='experience_details.html'">
+                    <div class="relative overflow-hidden rounded-t-lg">
+                        <img src="https://images.pexels.com/photos/1450360/pexels-photo-1450360.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Safari adventure in Malawi" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2016/11/14/04/14/elephant-1822636_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">Adventure</span>
+                        </div>
+                        <button class="wishlist-btn absolute top-4 right-4 w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <svg class="w-4 h-4 text-gray-600 hover:text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-semibold text-lg text-gray-900 mb-2">Liwonde National Park Safari</h3>
+                        <p class="text-gray-600 text-sm mb-4">Wildlife viewing and conservation education with local guides</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-900">4.8</span>
+                                <span class="text-sm text-gray-500 ml-1">(89 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-sm text-gray-500 mb-4">
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                </svg>
+                                2 days
+                            </span>
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                Liwonde
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">$420</span>
+                                <span class="text-sm text-gray-500">per person</span>
+                            </div>
+                            <button class="btn-primary text-sm px-4 py-2">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Card 3 -->
+                <div class="experience-card card group cursor-pointer" data-type="workshop" data-price="95" data-duration="full-day" data-location="dedza" data-rating="4.7" onclick="window.location.href='experience_details.html'">
+                    <div class="relative overflow-hidden rounded-t-lg">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Traditional craft workshop" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1450360/pexels-photo-1450360.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium">Workshop</span>
+                        </div>
+                        <button class="wishlist-btn absolute top-4 right-4 w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <svg class="w-4 h-4 text-gray-600 hover:text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-semibold text-lg text-gray-900 mb-2">Traditional Pottery Workshop</h3>
+                        <p class="text-gray-600 text-sm mb-4">Learn ancient pottery techniques from master craftspeople</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-900">4.7</span>
+                                <span class="text-sm text-gray-500 ml-1">(64 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-sm text-gray-500 mb-4">
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                </svg>
+                                1 day
+                            </span>
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                Dedza
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">$95</span>
+                                <span class="text-sm text-gray-500">per person</span>
+                            </div>
+                            <button class="btn-primary text-sm px-4 py-2">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Card 4 -->
+                <div class="experience-card card group cursor-pointer" data-type="safari" data-price="650" data-duration="week+" data-location="nkhata-bay" data-rating="4.9" onclick="window.location.href='experience_details.html'">
+                    <div class="relative overflow-hidden rounded-t-lg">
+                        <img src="https://images.pixabay.com/photo/2016/11/14/04/14/elephant-1822636_1280.jpg" alt="Wildlife safari experience" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1547036967-23d11aacaee0?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">Safari</span>
+                        </div>
+                        <button class="wishlist-btn absolute top-4 right-4 w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <svg class="w-4 h-4 text-gray-600 hover:text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-semibold text-lg text-gray-900 mb-2">Northern Safari Adventure</h3>
+                        <p class="text-gray-600 text-sm mb-4">Comprehensive wildlife experience across multiple national parks</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-900">4.9</span>
+                                <span class="text-sm text-gray-500 ml-1">(43 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-sm text-gray-500 mb-4">
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                </svg>
+                                7 days
+                            </span>
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                Nkhata Bay
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">$650</span>
+                                <span class="text-sm text-gray-500">per person</span>
+                            </div>
+                            <button class="btn-primary text-sm px-4 py-2">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Card 5 -->
+                <div class="experience-card card group cursor-pointer" data-type="cultural" data-price="180" data-duration="2-3-days" data-location="blantyre" data-rating="4.6" onclick="window.location.href='experience_details.html'">
+                    <div class="relative overflow-hidden rounded-t-lg">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Traditional music and dance" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1450360/pexels-photo-1450360.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">Cultural</span>
+                        </div>
+                        <button class="wishlist-btn absolute top-4 right-4 w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <svg class="w-4 h-4 text-gray-600 hover:text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-semibold text-lg text-gray-900 mb-2">Traditional Music & Dance Workshop</h3>
+                        <p class="text-gray-600 text-sm mb-4">Learn traditional Malawian dances and musical instruments</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-900">4.6</span>
+                                <span class="text-sm text-gray-500 ml-1">(78 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-sm text-gray-500 mb-4">
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                </svg>
+                                2 days
+                            </span>
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                Blantyre
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">$180</span>
+                                <span class="text-sm text-gray-500">per person</span>
+                            </div>
+                            <button class="btn-primary text-sm px-4 py-2">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Card 6 -->
+                <div class="experience-card card group cursor-pointer" data-type="adventure" data-price="320" data-duration="full-day" data-location="lilongwe" data-rating="4.5" onclick="window.location.href='experience_details.html'">
+                    <div class="relative overflow-hidden rounded-t-lg">
+                        <img src="https://images.pexels.com/photos/1191531/pexels-photo-1191531.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Adventure hiking experience" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">Adventure</span>
+                        </div>
+                        <button class="wishlist-btn absolute top-4 right-4 w-8 h-8 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+                            <svg class="w-4 h-4 text-gray-600 hover:text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-semibold text-lg text-gray-900 mb-2">Mountain Hiking Adventure</h3>
+                        <p class="text-gray-600 text-sm mb-4">Explore scenic mountain trails with experienced local guides</p>
+                        <div class="flex items-center mb-3">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-accent mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-sm font-medium text-gray-900">4.5</span>
+                                <span class="text-sm text-gray-500 ml-1">(92 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-sm text-gray-500 mb-4">
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                </svg>
+                                1 day
+                            </span>
+                            <span class="flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                Lilongwe
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">$320</span>
+                                <span class="text-sm text-gray-500">per person</span>
+                            </div>
+                            <button class="btn-primary text-sm px-4 py-2">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- No Results State -->
+            <div id="no-results" class="hidden text-center py-16">
+                <div class="max-w-md mx-auto">
+                    <svg class="w-16 h-16 text-gray-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                    <h3 class="text-lg font-heading font-semibold text-gray-900 mb-2">No experiences found</h3>
+                    <p class="text-gray-600 mb-4">Try adjusting your filters or search terms to find more experiences.</p>
+                    <button id="reset-search" class="btn-primary">Reset Search</button>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button id="load-more" class="btn-secondary">
+                    Load More Experiences
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-8">
+                <h2 class="text-fluid-2xl md:text-4xl font-heading font-bold text-gray-900 mb-4">
+                    Stay Updated
+                </h2>
+                <p class="text-fluid-base text-gray-600 max-w-2xl mx-auto">
+                    Get notified about new experiences, special offers, and community stories from Malawi
+                </p>
+            </div>
+
+            <form class="max-w-md mx-auto" id="newsletter-form">
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <input type="email" id="newsletter-email" placeholder="Enter your email address" class="input-field flex-1" required />
+                    <button type="submit" class="btn-primary whitespace-nowrap">
+                        Subscribe
+                    </button>
+                </div>
+                <p class="text-sm text-gray-500 mt-3">
+                    We respect your privacy. Unsubscribe at any time.
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="w-8 h-8 text-primary" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2L4 8v16l12 6 12-6V8L16 2zm0 2.5L25.5 9 16 13.5 6.5 9 16 4.5zM6 10.5l9 4.5v11l-9-4.5v-11zm11 15.5v-11l9-4.5v11l-9 4.5z"/>
+                        </svg>
+                        <span class="font-heading font-bold text-xl">Discover Malawi</span>
+                    </div>
+                    <p class="text-gray-300 mb-4 max-w-md">
+                        Connecting travelers with authentic Malawian experiences while empowering local communities through sustainable tourism and fair trade.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-heading font-semibold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="experience_listings.html" class="text-gray-300 hover:text-white transition-colors">Experiences</a></li>
+                        <li><a href="artisan_marketplace.html" class="text-gray-300 hover:text-white transition-colors">Marketplace</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="font-heading font-semibold text-lg mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Safety Guidelines</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Cancellation Policy</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-white transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 Discover Malawi Platform. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .filter-chip {
+            @apply px-3 py-1 text-sm border border-gray-200 rounded-full bg-white text-gray-700 hover:bg-gray-50 transition-colors cursor-pointer;
+        }
+
+        .filter-chip.active {
+            @apply bg-primary text-white border-primary;
+        }
+
+        .mobile-filter-chip {
+            @apply px-4 py-2 text-sm border border-gray-200 rounded-md bg-white text-gray-700 hover:bg-gray-50 transition-colors cursor-pointer text-center;
+        }
+
+        .mobile-filter-chip.active {
+            @apply bg-primary text-white border-primary;
+        }
+
+        .view-toggle {
+            @apply p-2 border border-gray-200 rounded-md text-gray-500 hover:text-gray-700 hover:bg-gray-50 transition-colors;
+        }
+
+        .view-toggle.active {
+            @apply bg-primary text-white border-primary;
+        }
+
+        .skeleton-card {
+            @apply bg-white rounded-lg shadow-base border border-gray-100;
+        }
+
+        .experience-card {
+            transition: all 0.3s ease;
+        }
+
+        .experience-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .wishlist-btn:hover svg {
+            fill: currentColor;
+        }
+
+        #experiences-grid.list-view {
+            @apply grid-cols-1;
+        }
+
+        #experiences-grid.list-view .experience-card {
+            @apply flex flex-row;
+        }
+
+        #experiences-grid.list-view .experience-card img {
+            @apply w-48 h-32 rounded-l-lg rounded-t-none;
+        }
+
+        #experiences-grid.list-view .experience-card .relative {
+            @apply flex-shrink-0;
+        }
+
+        @media (max-width: 768px) {
+            #experiences-grid.list-view .experience-card {
+                @apply flex-col;
+            }
+
+            #experiences-grid.list-view .experience-card img {
+                @apply w-full h-48 rounded-t-lg rounded-l-none;
+            }
+        }
+    </style>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Mobile filter panel
+        document.getElementById('mobile-filter-button').addEventListener('click', function() {
+            document.getElementById('mobile-filter-panel').classList.remove('hidden');
+        });
+
+        document.getElementById('close-filter-panel').addEventListener('click', function() {
+            document.getElementById('mobile-filter-panel').classList.add('hidden');
+        });
+
+        document.getElementById('filter-overlay').addEventListener('click', function() {
+            document.getElementById('mobile-filter-panel').classList.add('hidden');
+        });
+
+        // Filter functionality
+        let currentFilters = {
+            type: 'all',
+            price: 'all',
+            duration: 'all',
+            location: 'all',
+            search: ''
+        };
+
+        let currentSort = 'relevance';
+
+        // Desktop filter chips
+        document.querySelectorAll('.filter-chip').forEach(chip => {
+            chip.addEventListener('click', function() {
+                const filter = this.dataset.filter;
+                
+                // Update active state
+                document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Update filter
+                currentFilters.type = filter;
+                applyFilters();
+            });
+        });
+
+        // Mobile filter chips
+        document.querySelectorAll('.mobile-filter-chip').forEach(chip => {
+            chip.addEventListener('click', function() {
+                const filter = this.dataset.filter;
+                
+                // Update active state
+                document.querySelectorAll('.mobile-filter-chip').forEach(c => c.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Update filter
+                currentFilters.type = filter;
+            });
+        });
+
+        // Filter selects
+        document.getElementById('price-filter').addEventListener('change', function() {
+            currentFilters.price = this.value;
+            applyFilters();
+        });
+
+        document.getElementById('duration-filter').addEventListener('change', function() {
+            currentFilters.duration = this.value;
+            applyFilters();
+        });
+
+        document.getElementById('location-filter').addEventListener('change', function() {
+            currentFilters.location = this.value;
+            applyFilters();
+        });
+
+        // Mobile filter selects
+        document.getElementById('mobile-price-filter').addEventListener('change', function() {
+            currentFilters.price = this.value;
+        });
+
+        document.getElementById('mobile-duration-filter').addEventListener('change', function() {
+            currentFilters.duration = this.value;
+        });
+
+        document.getElementById('mobile-location-filter').addEventListener('change', function() {
+            currentFilters.location = this.value;
+        });
+
+        // Sort functionality
+        document.getElementById('sort-select').addEventListener('change', function() {
+            currentSort = this.value;
+            applyFilters();
+        });
+
+        document.getElementById('mobile-sort-select').addEventListener('change', function() {
+            currentSort = this.value;
+        });
+
+        // Search functionality
+        let searchTimeout;
+        document.getElementById('search-input').addEventListener('input', function() {
+            clearTimeout(searchTimeout);
+            searchTimeout = setTimeout(() => {
+                currentFilters.search = this.value.toLowerCase();
+                applyFilters();
+            }, 300);
+        });
+
+        // Apply filters button (mobile)
+        document.getElementById('apply-filters').addEventListener('click', function() {
+            // Sync mobile filters with desktop
+            document.getElementById('price-filter').value = document.getElementById('mobile-price-filter').value;
+            document.getElementById('duration-filter').value = document.getElementById('mobile-duration-filter').value;
+            document.getElementById('location-filter').value = document.getElementById('mobile-location-filter').value;
+            document.getElementById('sort-select').value = document.getElementById('mobile-sort-select').value;
+            
+            currentFilters.price = document.getElementById('mobile-price-filter').value;
+            currentFilters.duration = document.getElementById('mobile-duration-filter').value;
+            currentFilters.location = document.getElementById('mobile-location-filter').value;
+            currentSort = document.getElementById('mobile-sort-select').value;
+            
+            applyFilters();
+            document.getElementById('mobile-filter-panel').classList.add('hidden');
+        });
+
+        // Clear filters
+        document.getElementById('clear-filters').addEventListener('click', clearAllFilters);
+        document.getElementById('mobile-clear-filters').addEventListener('click', clearAllFilters);
+
+        function clearAllFilters() {
+            currentFilters = {
+                type: 'all',
+                price: 'all',
+                duration: 'all',
+                location: 'all',
+                search: ''
+            };
+            currentSort = 'relevance';
+            
+            // Reset UI
+            document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+            document.querySelector('.filter-chip[data-filter="all"]').classList.add('active');
+            document.querySelectorAll('.mobile-filter-chip').forEach(c => c.classList.remove('active'));
+            document.querySelector('.mobile-filter-chip[data-filter="all"]').classList.add('active');
+            
+            document.getElementById('price-filter').value = 'all';
+            document.getElementById('duration-filter').value = 'all';
+            document.getElementById('location-filter').value = 'all';
+            document.getElementById('sort-select').value = 'relevance';
+            document.getElementById('mobile-price-filter').value = 'all';
+            document.getElementById('mobile-duration-filter').value = 'all';
+            document.getElementById('mobile-location-filter').value = 'all';
+            document.getElementById('mobile-sort-select').value = 'relevance';
+            document.getElementById('search-input').value = '';
+            
+            applyFilters();
+        }
+
+        // Apply filters function
+        function applyFilters() {
+            showLoading();
+            
+            setTimeout(() => {
+                const cards = document.querySelectorAll('.experience-card');
+                let visibleCount = 0;
+                
+                cards.forEach(card => {
+                    let show = true;
+                    
+                    // Type filter
+                    if (currentFilters.type !== 'all' && card.dataset.type !== currentFilters.type) {
+                        show = false;
+                    }
+                    
+                    // Price filter
+                    if (currentFilters.price !== 'all') {
+                        const price = parseInt(card.dataset.price);
+                        const priceRange = currentFilters.price;
+                        
+                        if (priceRange === '0-100' && (price < 0 || price > 100)) show = false;
+                        if (priceRange === '100-300' && (price < 100 || price > 300)) show = false;
+                        if (priceRange === '300-500' && (price < 300 || price > 500)) show = false;
+                        if (priceRange === '500+' && price < 500) show = false;
+                    }
+                    
+                    // Duration filter
+                    if (currentFilters.duration !== 'all' && card.dataset.duration !== currentFilters.duration) {
+                        show = false;
+                    }
+                    
+                    // Location filter
+                    if (currentFilters.location !== 'all' && card.dataset.location !== currentFilters.location) {
+                        show = false;
+                    }
+                    
+                    // Search filter
+                    if (currentFilters.search) {
+                        const title = card.querySelector('h3').textContent.toLowerCase();
+                        const description = card.querySelector('p').textContent.toLowerCase();
+                        if (!title.includes(currentFilters.search) && !description.includes(currentFilters.search)) {
+                            show = false;
+                        }
+                    }
+                    
+                    if (show) {
+                        card.style.display = 'block';
+                        visibleCount++;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+                
+                // Sort visible cards
+                sortExperiences();
+                
+                // Update results count
+                document.getElementById('results-count').textContent = visibleCount;
+                document.getElementById('total-experiences').textContent = visibleCount;
+                
+                // Show/hide no results
+                if (visibleCount === 0) {
+                    document.getElementById('no-results').classList.remove('hidden');
+                    document.getElementById('experiences-grid').classList.add('hidden');
+                } else {
+                    document.getElementById('no-results').classList.add('hidden');
+                    document.getElementById('experiences-grid').classList.remove('hidden');
+                }
+                
+                hideLoading();
+            }, 500);
+        }
+
+        // Sort experiences
+        function sortExperiences() {
+            const grid = document.getElementById('experiences-grid');
+            const cards = Array.from(grid.querySelectorAll('.experience-card')).filter(card => card.style.display !== 'none');
+            
+            cards.sort((a, b) => {
+                switch (currentSort) {
+                    case 'price-low':
+                        return parseInt(a.dataset.price) - parseInt(b.dataset.price);
+                    case 'price-high':
+                        return parseInt(b.dataset.price) - parseInt(a.dataset.price);
+                    case 'rating':
+                        return parseFloat(b.dataset.rating) - parseFloat(a.dataset.rating);
+                    case 'duration':
+                        const durationOrder = { 'half-day': 1, 'full-day': 2, '2-3-days': 3, 'week+': 4 };
+                        return durationOrder[a.dataset.duration] - durationOrder[b.dataset.duration];
+                    default:
+                        return 0;
+                }
+            });
+            
+            // Reorder DOM elements
+            cards.forEach(card => grid.appendChild(card));
+        }
+
+        // View toggle
+        document.getElementById('grid-view').addEventListener('click', function() {
+            document.querySelectorAll('.view-toggle').forEach(btn => btn.classList.remove('active'));
+            this.classList.add('active');
+            document.getElementById('experiences-grid').classList.remove('list-view');
+        });
+
+        document.getElementById('list-view').addEventListener('click', function() {
+            document.querySelectorAll('.view-toggle').forEach(btn => btn.classList.remove('active'));
+            this.classList.add('active');
+            document.getElementById('experiences-grid').classList.add('list-view');
+        });
+
+        // Loading states
+        function showLoading() {
+            document.getElementById('loading-skeleton').classList.remove('hidden');
+            document.getElementById('experiences-grid').classList.add('hidden');
+        }
+
+        function hideLoading() {
+            document.getElementById('loading-skeleton').classList.add('hidden');
+            document.getElementById('experiences-grid').classList.remove('hidden');
+        }
+
+        // Wishlist functionality
+        document.querySelectorAll('.wishlist-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const svg = this.querySelector('svg');
+                if (svg.style.fill === 'currentColor') {
+                    svg.style.fill = 'none';
+                    svg.classList.remove('text-red-500');
+                    svg.classList.add('text-gray-600');
+                } else {
+                    svg.style.fill = 'currentColor';
+                    svg.classList.remove('text-gray-600');
+                    svg.classList.add('text-red-500');
+                }
+            });
+        });
+
+        // Load more functionality
+        document.getElementById('load-more').addEventListener('click', function() {
+            this.innerHTML = `
+                <svg class="animate-spin w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                Loading...
+            `;
+            
+            setTimeout(() => {
+                this.innerHTML = `
+                    Load More Experiences
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                `;
+            }, 1000);
+        });
+
+        // Reset search
+        document.getElementById('reset-search').addEventListener('click', clearAllFilters);
+
+        // Newsletter form
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('newsletter-email').value;
+            
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+
+            alert('Thank you for subscribing! You\'ll receive updates about new experiences and special offers.');
+            document.getElementById('newsletter-email').value = '';
+        });
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            applyFilters();
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Configuration files (sensitive)
+config/config.php
+.env
+
+# Uploaded files (user content)
+uploads/products/*
+uploads/profiles/*
+!uploads/products/.gitkeep
+!uploads/profiles/.gitkeep
+
+# Compiled CSS
+css/main.css
+
+# Cache
+cache/
+tmp/
+
+# Package files
+package-lock.json
+composer.lock
